@@ -1,0 +1,13 @@
+# Secrets
+*.key
+*.pem
+*.env
+.env*
+secrets/
+vault-pass*
+*.vault
+
+# OS / editor
+.DS_Store
+*.swp
+.vscode/
