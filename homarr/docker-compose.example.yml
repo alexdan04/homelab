@@ -1,0 +1,14 @@
+# Homarr: example compose file (no real secrets)
+# Generate a key with:  openssl rand -hex 32
+services:
+  homarr:
+    container_name: homarr
+    image: ghcr.io/homarr-labs/homarr:latest   # consider pinning, e.g. :v2
+    restart: unless-stopped
+    volumes:
+      - ./appdata:/appdata
+      # - /var/run/docker.sock:/var/run/docker.sock  # optional, only for Docker integration
+    environment:
+      - SECRET_ENCRYPTION_KEY=REPLACE_WITH_64_CHAR_HEX_KEY
+    ports:
+      - '7575:7575'
