@@ -22,21 +22,6 @@ A Proxmox VE homelab built on a Dell PowerEdge T20, documented as I build it. Th
 - **Storage:** 240 GB SSD for the OS, 3x 1 TB HDD in a ZFS RAIDZ1 pool (`tank`, 1.75 TiB usable)
 - **Memory:** 24 GB, with ZFS ARC capped at 6 GiB
 
-## Repository layout
-
-```
-homelab/
-├── README.md
-├── hardware.md
-├── changelog.md
-├── proxmox/
-│   ├── install-notes.md
-│   ├── storage.md
-│   └── troubleshooting.md
-└── decisions/
-    └── 0001-raidz1-for-tank.md
-```
-
 ## Documentation conventions
 
 Each project follows the same template: Goal, Design, Steps, Verification, Troubleshooting, Next steps. Design choices are recorded in `decisions/` so the reasoning is preserved, not just the result.
