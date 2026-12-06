@@ -1,7 +1,8 @@
 # Homelab
 
-Single-node Proxmox virtualization platform on a Dell PowerEdge T20 with ZFS RAIDZ1 storage. On top of it, an LXC-based Docker environment hosting a dashboard (Homarr), monitoring (Uptime Kuma), and a media automation stack, with secure remote access through Tailscale and no exposed ports. All of it is documented in Git with runbooks, troubleshooting logs, and architecture decision records (ADRs).> 
-**Goal:** The goal is to practice real sysadmin work (virtualization, storage, backups, networking, monitoring, automation) and keep reproducible notes on every step.
+Single-node Proxmox virtualization platform on a Dell PowerEdge T20 with ZFS RAIDZ1 storage. On top of it, an LXC-based Docker environment hosting a dashboard (Homarr), monitoring (Uptime Kuma), and a media automation stack, with secure remote access through Tailscale and no exposed ports. All of it is documented in Git with runbooks, troubleshooting logs, and architecture decision records (ADRs).
+
+> **Goal:** The goal is to practice real sysadmin work (virtualization, storage, backups, networking, monitoring, automation) and keep reproducible notes on every step.
 
 ## Services
 
