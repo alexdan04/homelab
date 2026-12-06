@@ -16,7 +16,7 @@ A Proxmox VE homelab built on a Dell PowerEdge T20, documented as I build it.
 
 - **Host:** Dell PowerEdge T20
 - **Hypervisor:** Proxmox VE 9.3.1 (no-subscription repository)
-- **Storage:** 240 GB SSD for the OS, 3x 1 TB HDD in a ZFS RAIDZ1 pool (`tank`, 1.75 TiB usable)
+- **Storage:** 240 GB SSD for the OS, 3x 1 TB HDD in a ZFS RAIDZ1 pool
 - **Memory:** 24 GB, with ZFS ARC capped at 6 GiB
 
 ## Documentation conventions
