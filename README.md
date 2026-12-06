@@ -2,18 +2,14 @@
 
 A Proxmox VE homelab built on a Dell PowerEdge T20, documented as I build it. The goal is to practice real sysadmin work (virtualization, storage, backups, networking, monitoring, automation) and keep reproducible notes on every step.
 
-## Status
+## Services
 
-| Area | State |
-|------|-------|
-| Hardware prep | Done |
-| Proxmox VE install | Done |
-| ZFS storage (`tank`) | Done |
-| Network plan / VLANs | Planned |
-| Backups (tested restore) | Planned |
-| First services | Planned |
-| Monitoring | Planned |
-| Automation (Ansible / cloud-init) | Planned |
+| Service     | Purpose                                             | Image                               |
+| ----------- | --------------------------------------------------- | ----------------------------------- |
+| Homarr      | Dashboard for all homelab services                  | `ghcr.io/homarr-labs/homarr`        |
+| Uptime Kuma | Uptime and status monitoring with alerts            | `louislam/uptime-kuma:2`            |
+| Tailscale   | Remote access via subnet router on the Proxmox host | installed from Tailscale's apt repo |
+
 
 ## Overview
 
